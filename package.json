@@ -1,0 +1,17 @@
+{
+  "name": "task-api-sqlite",
+  "version": "1.0.0",
+  "description": "CRUD Task API backed by SQLite (Week 3 assignment)",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
